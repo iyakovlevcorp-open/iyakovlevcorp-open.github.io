@@ -1,6 +1,6 @@
 :HL["/_next/static/media/a2d2bca09985fd9b-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/css/8d9e83fa8925c663.css","style"]
 :HL["/_next/static/css/5e7b441a3a41f3c5.css","style"]
-:HL["/_next/static/css/f4d71f5b5328dec3.css","style"]
-:HL["/_next/static/css/dc5f7262d867c3ae.css","style"]
-0:{"buildId":"gqUgN1nv-cSoXvNnYC9Pq","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"projects","paramType":null,"paramKey":"projects","hasRuntimePrefetch":false,"slots":{"children":{"name":"interfax","paramType":null,"paramKey":"interfax","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["/_next/static/css/0788a369673a5820.css","style"]
+:HL["/_next/static/css/b6a835d862eb4705.css","style"]
+0:{"buildId":"PfeNfITLzYKwgRiE5l2h8","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"projects","paramType":null,"paramKey":"projects","hasRuntimePrefetch":false,"slots":{"children":{"name":"interfax","paramType":null,"paramKey":"interfax","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
